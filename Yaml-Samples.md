@@ -5,7 +5,7 @@ There are several scenarios for deploying your Azure Functions application. The 
 For all of the scenarios you need to follow these common steps:
 1. You need to create a service connection between Azure DevOps project and your Azure account. [Instructions here](https://docs.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure?view=azdevops#create-an-azure-resource-manager-service-connection-using-automated-security).
 2. You need to edit the yaml file so that the variables are defined. There are individual steps for the [linux consumption](https://github.com/Azure/azure-functions-devops-build/wiki/Yaml-Samples#linux-consumption), [linux dedicated](https://github.com/Azure/azure-functions-devops-build/wiki/Yaml-Samples#linux-dedicated) and [windows](https://github.com/Azure/azure-functions-devops-build/wiki/Yaml-Samples#windows) below.
-3. Rename the yaml file to be azure-pipelines.yaml
+3. Rename the yaml file to be azure-pipelines.yml
 4. Add the yaml file to your build in Azure DevOps
 
 ### Linux consumption
