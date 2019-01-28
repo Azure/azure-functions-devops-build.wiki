@@ -15,7 +15,7 @@ The linux consumption examples are [here](https://github.com/Azure/azure-functio
 * functionappName: the name of your function application on azure
 * resourceGroupName: the name of the resource group that contains your function application
 
-There is also a third step for linux consumption. This involves installing two external third party extensions. The first is [setting app settings](https://marketplace.visualstudio.com/acquisition?itemName=hboelman.AzureAppServiceSetAppSettings) and the second is [creating a sas token](https://marketplace.visualstudio.com/acquisition?itemName=pascalnaber.PascalNaber-Xpirit-CreateSasToken). These extensions need to be installed to your azure devops organization before you run the build.
+There is also an extra step for linux consumption. This involves installing two external third party extensions. The first is [setting app settings](https://marketplace.visualstudio.com/acquisition?itemName=hboelman.AzureAppServiceSetAppSettings) and the second is [creating a sas token](https://marketplace.visualstudio.com/acquisition?itemName=pascalnaber.PascalNaber-Xpirit-CreateSasToken). These extensions need to be installed to your azure devops organization before you run the build.
 
 ### Linux dedicated
 The linux dedicated examples are [here](https://github.com/Azure/azure-functions-devops-build/tree/master/sample_yaml_builds/linux/dedicated). You need to replace the following variables:
