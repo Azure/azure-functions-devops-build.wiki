@@ -1,4 +1,4 @@
-If you are interested in just dragging and dropping an azure pipelines file into your project and running a build based off it then follow these instructions. If you are interested in setting up your build through an interactive experience please look at the `az functionapp devops-build` command.
+If you are interested in just dragging and dropping an azure pipelines file into your project and running a build based off it then follow these instructions. If you are interested in setting up your build through an interactive experience  we are looking to release a new command in the next az CLI release called `az functionapp devops-build`.
 
 There are several scenarios for deploying your Azure Functions application. The required setups and yaml files needed to deploy each of the scenarios different scenarios will be explained individually below.
 
